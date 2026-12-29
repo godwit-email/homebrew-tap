@@ -1,13 +1,13 @@
 cask "godwit" do
-  version "1.49.0"
+  version "1.50.0"
 
   on_arm do
-    url "https://dl.godwit.email/godwit-1.49.0-arm64.dmg"
-    sha256 "a877504713fc08633e7dc05e92c93c858d16b0f76490b95da7bdc435b49b8a2f"
+    url "https://dl.godwit.email/godwit-1.50.0-arm64.dmg"
+    sha256 "514ad58b722bdcad552210f5105aee27fc3d0f786ab694d4a835bc79498f08ec"
   end
   on_intel do
-    url "https://dl.godwit.email/godwit-1.49.0-amd64.dmg"
-    sha256 "3a0b322c15340ddaf02c57e79dea047b649be6d2da143a67e98b6eacd7a87762"
+    url "https://dl.godwit.email/godwit-1.50.0-amd64.dmg"
+    sha256 "a773dd605377a7c093fd858ceb593fce6f4df0c56723111d5eac36f31af162bd"
   end
 
   name "Godwit"
